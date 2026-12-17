@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": 1,
+    "english": "What are you doing?",
+    "translation": "O que você está fazendo?",
+    "pronunciation": "Uótâr iú duin?",
+    "ipa": "/wʌt ər ju ˈduːɪŋ/",
+    "category": "Conversation"
+  },
+  {
+    "id": 2,
+    "english": "I don't know.",
+    "translation": "Eu não sei.",
+    "pronunciation": "Ai dounôu",
+    "ipa": "/aɪ doʊnt noʊ/",
+    "category": "Daily English"
+  },
+  {
+    "id": 3,
+    "english": "Could you help me?",
+    "translation": "Você poderia me ajudar?",
+    "pronunciation": "Kúdja hélp mi?",
+    "ipa": "/kʊdʒə help mi/",
+    "category": "Conversation"
+  }
+]
